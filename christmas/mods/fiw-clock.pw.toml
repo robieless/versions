@@ -1,0 +1,13 @@
+name = "Fiw Clock"
+filename = "fiw-clock-neoforge-1.21.1-1.2.0.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/knjOyXW2/versions/FcSs1dL8/fiw-clock-neoforge-1.21.1-1.2.0.jar"
+hash-format = "sha512"
+hash = "f1808243f9a82eeba5b320737bf23cc8d734484eb8cf2d61414d2c2f6269446fb11ec1f7b0c91314d34780919c0a97c269967b5342622a86aead74879c999526"
+
+[update]
+[update.modrinth]
+mod-id = "knjOyXW2"
+version = "FcSs1dL8"

@@ -1,0 +1,13 @@
+name = "Fiw Admin Utilities"
+filename = "fiw-admin-tools-neoforge-1.21.1-1.4.0.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/f1yH9Ggq/versions/vceRxhT5/fiw-admin-tools-neoforge-1.21.1-1.4.0.jar"
+hash-format = "sha512"
+hash = "9ade064cf91c269923d880d6b1674503c333e8533fc38af487f09e3d91cbb0df8d4ef30929a9ef4773a9d93548616754e37a4d656d2f3598f8a476286f923b80"
+
+[update]
+[update.modrinth]
+mod-id = "f1yH9Ggq"
+version = "vceRxhT5"

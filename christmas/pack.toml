@@ -1,0 +1,16 @@
+name = "Christmas"
+author = "robieless"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "402c0686e6f29f430f4634deffaf6575b6ff04c24082ae214efc7794bc355cf3"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.267"
+
+[options]
+datapack-folder = "world/datapacks/"

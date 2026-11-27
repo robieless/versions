@@ -1,0 +1,6 @@
+["yungscavebiomes:sand_snapper"]
+	allowNormalSpawning = false
+	allowSpawners = false
+	allowSpawnEggs = false
+	allowConversions = false
+	removeAggressively = true

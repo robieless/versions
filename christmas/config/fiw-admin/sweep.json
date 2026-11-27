@@ -1,0 +1,47 @@
+{
+  "enabled": false,
+  "items": {
+    "enabled": false,
+    "timerCleanEnabled": true,
+    "intervalMinutes": 10,
+    "thresholdCleanEnabled": true,
+    "maxGroundItems": 1500,
+    "minItemAgeSeconds": 120,
+    "exemptNamedItems": true,
+    "ignoredItems": [
+      "minecraft:nether_star"
+    ],
+    "onlyTheseItems": []
+  },
+  "mobs": {
+    "enabled": false,
+    "checkIntervalSeconds": 60,
+    "perChunkCaps": {
+      "enabled": true,
+      "defaultCap": 40
+    },
+    "globalCaps": {},
+    "globalCapsEnabled": false,
+    "exemptNamed": true,
+    "exemptTamed": true,
+    "exemptLeashed": true,
+    "exemptPersistent": true,
+    "neverClean": [
+      "minecraft:villager",
+      "minecraft:iron_golem",
+      "minecraft:allay"
+    ]
+  },
+  "warnings": {
+    "enabled": true,
+    "chatSteps": [
+      60,
+      30,
+      10
+    ],
+    "actionbarFinalCountdown": 5,
+    "message": "&eGround items clearing in &c{seconds}s&e!"
+  },
+  "announceResults": "admins",
+  "notifyPermission": "fiw.sweep.notify"
+}

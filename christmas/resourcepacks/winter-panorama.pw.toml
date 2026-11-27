@@ -1,0 +1,13 @@
+name = "Winter Panorama"
+filename = "Winter Panorama.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/XDjeGGHa/versions/JXJFsMgk/Winter%20Panorama.zip"
+hash-format = "sha512"
+hash = "503159e0553e390ef13420dcaa1cfcf9d6e0bb6f51a07c21b2d13c453758565b4d6cd6bc2e008aa9888b60b9e52667e145e8795ec355289adc9681dd4fdad4b4"
+
+[update]
+[update.modrinth]
+mod-id = "XDjeGGHa"
+version = "JXJFsMgk"

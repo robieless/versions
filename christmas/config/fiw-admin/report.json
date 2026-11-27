@@ -1,0 +1,11 @@
+{
+  "enabled": false,
+  "cooldownSeconds": 60,
+  "notifyPermission": "fiw.report.notify",
+  "submittedMessage": "&aYour report has been submitted to staff.",
+  "cooldownMessage": "&cPlease wait before submitting another report.",
+  "discord": {
+    "enabled": false,
+    "webhookUrl": ""
+  }
+}

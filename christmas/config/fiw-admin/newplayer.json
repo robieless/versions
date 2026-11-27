@@ -1,0 +1,9 @@
+{
+  "enabled": false,
+  "notifyPermission": "fiw.alert.notify",
+  "adminMessage": "&e⭐ New player joined for the first time: &b{player}",
+  "broadcastMessage": "",
+  "discordEnabled": false,
+  "discordWebhookUrl": "",
+  "discordMessage": "⭐ New player: {player}"
+}

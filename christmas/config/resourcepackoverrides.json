@@ -1,0 +1,35 @@
+{
+  "schema_version": "2",
+  "default_packs": [
+      "mod/subtle_effects:resourcepacks/biome_color_water_particles",
+      "vanillabackport:backported_ost",
+      "file/Computer Craft Recreated v1.3.zip",
+      "continuity:glass_pane_culling_fix",
+      "continuity:default",
+      "file/Winter Panorama.zip",
+      "file/Minceraft.zip"
+  ],
+  "pack_overrides": {
+      "1": [
+          "mod/subtle_effects:resourcepacks/biome_color_water_particles",
+          "vanillabackport:backported_ost",
+          "file/Computer Craft Recreated v1.3.zip",
+          "continuity:glass_pane_culling_fix",
+          "continuity:default",
+          "mod_resources",
+          "fabirc",
+          "moonlight:merged_pack",
+          "mod/lootr:resourcepacks/old_textures",
+          "builtin/spawn/respawned",
+          "builtin/spawn/respawned_eggs",
+          "vanillabackport:freshly_animated",
+          "vanillabackport:freshly_animated_legacy",
+          "programmer_art",
+          "file/Winter Panorama.zip",
+          "file/Minceraft.zip"
+      ],
+      "$$1": {
+          "hidden": true
+      }
+  }
+}

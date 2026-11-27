@@ -1,0 +1,50 @@
+{
+  "enabled": false,
+  "scanIntervalSeconds": 5,
+  "gracePeriodSecondsAfterStart": 30,
+  "notifyPermission": "fiw.dupe.notify",
+  "discord": {
+    "enabled": false,
+    "webhookUrl": ""
+  },
+  "rateDetector": {
+    "enabled": true,
+    "windowSeconds": 10,
+    "threshold": 64.0,
+    "exemptWhileContainerOpen": true,
+    "watchList": [
+      {
+        "itemId": "minecraft:netherite_ingot",
+        "weight": 8.0
+      },
+      {
+        "itemId": "minecraft:diamond",
+        "weight": 4.0
+      },
+      {
+        "itemId": "minecraft:nether_star",
+        "weight": 16.0
+      },
+      {
+        "itemId": "minecraft:elytra",
+        "weight": 16.0
+      }
+    ],
+    "response": {
+      "tier": "ALERT",
+      "durationSeconds": 0
+    },
+    "chunkScope": {
+      "enabled": false,
+      "thresholdMultiplier": 4.0
+    }
+  },
+  "signatureDetector": {
+    "enabled": true,
+    "watchList": [],
+    "response": {
+      "tier": "ALERT",
+      "durationSeconds": 0
+    }
+  }
+}
