@@ -144,6 +144,16 @@ hash = "febb2ffedfb75474364590c1231a9330d9161f875b92b03e4ff1ddb2c759d992"
 metafile = true
 
 [[files]]
+file = "mods/betterf3-spark-module.pw.toml"
+hash = "63a3200d03612eaebaeb9bc6238cc0a069555f6ef8f2111c10591412404553cb"
+metafile = true
+
+[[files]]
+file = "mods/betterf3.pw.toml"
+hash = "c9aca350959a8936b054c7164fb55d789ab1e0d38cff2af48b78f70af2bc0c6d"
+metafile = true
+
+[[files]]
 file = "mods/bookshelf-lib.pw.toml"
 hash = "68d6016fa3707c434b3aca5db041c7518c70feb53d0183faa2502cc6efd4c827"
 metafile = true
@@ -756,11 +766,6 @@ metafile = true
 [[files]]
 file = "mods/supplementaries.pw.toml"
 hash = "e9f37eb4b771b2eaf99452bfd94c1b202f2a2bc057d41bde404eea02ac76a8c4"
-metafile = true
-
-[[files]]
-file = "mods/tabtps.pw.toml"
-hash = "48986d45465dc02a17d0d935900af61a75d2e7a96d2add0d00ac08a7b546aee7"
 metafile = true
 
 [[files]]
