@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/badmobs-common.toml"
-hash = "42e24752a70b96d67658426c8c13f56a84012cf52048ab44309ae6b42a052675"
+hash = "3864f534f43c6ec9f05f6bc6a142295a1cb84499cca3d41d9a75649dfb32fd75"
 
 [[files]]
 file = "config/create-server.toml"
