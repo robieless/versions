@@ -513,8 +513,9 @@ hash = "bd5bff86bc51d20fe7588a954b90ee451e9fde418270d49b20ab72645944a8f9"
 metafile = true
 
 [[files]]
-file = "mods/jschlatt-christmas.pw.yoml"
+file = "mods/jschlatt-christmas.pw.toml"
 hash = "ec6dfc620c6693c27d4baec2a995701feb9da915391d2344855e1ec54272c05a"
+metafile = true
 
 [[files]]
 file = "mods/kotlin-for-forge.pw.toml"
