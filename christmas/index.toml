@@ -229,7 +229,7 @@ metafile = true
 
 [[files]]
 file = "mods/controlify.pw.toml"
-hash = "9ce099a49bec1334360d3f285daa07f714e605e9fb5cee4ccf7ee49b3dbd44e3"
+hash = "83f15ee59c1e91c79b990b63615ba3bbbf2ff4a943f233cf6f0109eb36f93fba"
 metafile = true
 
 [[files]]
