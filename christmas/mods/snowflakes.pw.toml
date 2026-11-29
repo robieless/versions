@@ -2,6 +2,11 @@ name = "SnowFlakes"
 filename = "SnowFlakesMod-2.0.jar"
 side = "client"
 
+[option]
+optional = true
+default = true
+description = "Optional visual effect that may reduce performance on weaker PCs."
+
 [download]
 url = "https://cdn.modrinth.com/data/d2Hkefp2/versions/rwYCByjQ/SnowFlakesMod-2.0.jar"
 hash-format = "sha512"

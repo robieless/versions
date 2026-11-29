@@ -94,7 +94,7 @@ metafile = true
 
 [[files]]
 file = "mods/ambientsounds.pw.toml"
-hash = "1801f6f6bf0bd7eaf33544c0ad137f9162aa35239a030efe29a899f5c28bddfa"
+hash = "37e317008f35e1242f777c764da055d6b80ddaf67d211ec89ba0c2e861ee7f06"
 metafile = true
 
 [[files]]
@@ -225,6 +225,11 @@ metafile = true
 [[files]]
 file = "mods/continuity.pw.toml"
 hash = "2e082857985c7550efdad38a1997b9805051b07fb61b0cd30921e786a8521130"
+metafile = true
+
+[[files]]
+file = "mods/controlify.pw.toml"
+hash = "9ce099a49bec1334360d3f285daa07f714e605e9fb5cee4ccf7ee49b3dbd44e3"
 metafile = true
 
 [[files]]
@@ -394,7 +399,7 @@ metafile = true
 
 [[files]]
 file = "mods/entitytexturefeatures.pw.toml"
-hash = "ed1b9c3018ec4e6afbaafd1544138a4f11bc211683ecf9c5d28b42553f60e8c7"
+hash = "4cfdf46f4ac2017dc0292642a447c60794c282f0f7dd3727f99dae86e3902551"
 metafile = true
 
 [[files]]
@@ -539,7 +544,7 @@ metafile = true
 
 [[files]]
 file = "mods/lambdynamiclights.pw.toml"
-hash = "ebf0dae777cc19c354a662dc8144009dff7269b2d05624b4591fcb7de56fc14e"
+hash = "4ed5120637546562bb5604de6423a8d6c28774833c0018fbdd576d85cb28ceab"
 metafile = true
 
 [[files]]
@@ -569,7 +574,7 @@ metafile = true
 
 [[files]]
 file = "mods/make_bubbles_pop.pw.toml"
-hash = "8c5d6a4e7804c630aee2c3f9555dd2ca809198cfbeac7eb278cee536cad7d6af"
+hash = "9977ec23e3b2d6601bc783a920b07a79146a26a7fe4e07d24d513db36731dae3"
 metafile = true
 
 [[files]]
@@ -644,7 +649,7 @@ metafile = true
 
 [[files]]
 file = "mods/particle-rain.pw.toml"
-hash = "2c96e01b4d0914dc9960ea36ac38e0c8f530299f3bbaf00e95ab766939d2a11c"
+hash = "f6151fca78bfb575f6679665a261c42026e83e764ce638b7153120c779c6efaf"
 metafile = true
 
 [[files]]
@@ -724,7 +729,7 @@ metafile = true
 
 [[files]]
 file = "mods/snowflakes.pw.toml"
-hash = "9fc021d77a6667ceb9f865b69c0526004d8f70caf0eeb4b864867daead48c75a"
+hash = "3ce5305af341c96c62f54ba89df9f5d4542ce88dfae4e8cc8fa83a6c06c69182"
 metafile = true
 
 [[files]]
@@ -749,7 +754,7 @@ metafile = true
 
 [[files]]
 file = "mods/sound.pw.toml"
-hash = "4063a3c0f2f9a6544a870f0b90679441d7333652875dafbe3db255fc67f72c82"
+hash = "272ec99d1ed3c5d32494015ed37a1d7916d88d3695a9c7bb10c93a87c60d21ad"
 metafile = true
 
 [[files]]

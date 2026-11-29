@@ -2,6 +2,11 @@ name = "Make Bubbles Pop"
 filename = "make_bubbles_pop-0.4.0-beta.2-neoforge-mc1.21-1.21.1.jar"
 side = "client"
 
+[option]
+optional = true
+default = true
+description = "Optional visual effect that may reduce performance on weaker PCs."
+
 [download]
 url = "https://cdn.modrinth.com/data/gPCdW0Wr/versions/OkGl4Kh9/make_bubbles_pop-0.4.0-beta.2-neoforge-mc1.21-1.21.1.jar"
 hash-format = "sha512"
